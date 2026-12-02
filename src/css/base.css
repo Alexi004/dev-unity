@@ -109,3 +109,17 @@ body {
   opacity: 0.3;
   pointer-events: none;
 }
+
+/* Links */
+.link {
+  padding: 0 4px;
+  transition: background-color 300ms ease-out;
+}
+.link:hover,
+.link:focus-visible {
+  outline: 1px solid #000;
+  outline-offset: -1px;
+}
+.link:active {
+  background-color: #eee;
+}
