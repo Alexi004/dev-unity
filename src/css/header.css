@@ -1,0 +1,80 @@
+/* Header */
+.header {
+  padding: 5px 0;
+}
+
+.header-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 62px;
+}
+
+/* Logo position */
+.header .logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Header right */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Navigation */
+.main-nav {
+  display: none;
+}
+
+.main-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.main-nav-link {
+  display: block;
+}
+
+/* Header actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Header button */
+.header .header-btn {
+  display: none;
+}
+
+/* Styles for Tablet devices */
+@media only screen and (min-width: 768px) {
+  .header-container {
+    justify-content: space-between;
+  }
+
+  .header .logo {
+    position: static;
+    transform: none;
+  }
+
+  .header .header-btn {
+    display: inline-flex;
+  }
+}
+
+/* Styles for Desktop devices */
+@media only screen and (min-width: 1440px) {
+  .main-nav {
+    display: block;
+  }
+
+  .header .mobile-menu-btn {
+    display: none;
+  }
+}
