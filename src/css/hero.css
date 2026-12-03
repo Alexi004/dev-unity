@@ -10,8 +10,8 @@
 }
 
 .hero-title {
-  max-width: 216px;
-  margin: 0 0 24px;
+  max-width: 335px;
+  margin-bottom: 24px;
   font-size: 40px;
   line-height: 1.2;
 }
@@ -22,14 +22,13 @@
 }
 
 .hero-paragraph {
-  margin: 0 0 32px;
+  margin-bottom: 32px;
 }
 
 .hero-btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-sizing: border-box;
   width: 100%;
   max-width: 335px;
   padding: 12px 24px;
@@ -44,7 +43,7 @@
 }
 
 .hero-btn:hover,
-.hero-btn:focus-visible {
+.hero-btn:focus {
   background-color: #333;
 }
 
@@ -60,29 +59,20 @@
 
 /* Tablet */
 @media screen and (min-width: 768px) {
-  .hero .container {
-    padding-right: 32px;
-    padding-left: 32px;
-  }
-
   .hero-content {
     flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
     gap: 80px;
   }
 
   .hero-title {
-    flex: 1;
     max-width: 312px;
     margin-bottom: 0;
   }
 
   .hero-column {
-    flex: 0 0 312px;
-    max-width: 312px;
+    max-width: 616px;
   }
-
+  
   .hero-btn {
     align-self: flex-start;
     width: auto;
@@ -92,13 +82,8 @@
 
 /* Desktop */
 @media screen and (min-width: 1440px) {
-  .hero .container {
-    padding-right: 64px;
-    padding-left: 64px;
-  }
-
   .hero-title {
-    max-width: 600px;
+    max-width: 616px;
     font-size: 56px;
   }
 }
