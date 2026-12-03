@@ -15,36 +15,12 @@
 .hero-column {
   display: flex;
   flex-direction: column;
-}
-
-.hero-paragraph {
-  margin-bottom: 32px;
+  justify-content: space-between;
+  gap: 32px;
 }
 
 .hero-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: 100%;
-  max-width: 335px;
-  padding: 12px 24px;
-  border: 1px solid #000;
-  background-color: #000;
-  color: #fff;
-  text-align: center;
-  cursor: pointer;
-  transition:
-    background-color 250ms ease,
-    color 250ms ease;
-}
-
-.hero-btn:hover,
-.hero-btn:focus {
-  background-color: #333;
-}
-
-.hero-btn:active {
-  background-color: #555;
 }
 
 .hero-img {
@@ -54,20 +30,17 @@
 }
 
 /* Tablet */
-@media screen and (min-width: 768px) {
+@media only screen and (min-width: 768px) {
   .hero-content {
     flex-direction: row;
     gap: 80px;
   }
 
   .hero-title {
-    max-width: 312px;
+    min-width: 312px;
+    margin-bottom: 32px;
   }
 
-  .hero-column {
-    max-width: 616px;
-  }
-  
   .hero-btn {
     align-self: flex-start;
     width: auto;
@@ -76,9 +49,14 @@
 }
 
 /* Desktop */
-@media screen and (min-width: 1440px) {
+@media only screen and (min-width: 1440px) {
   .hero-title {
     max-width: 616px;
     font-size: 56px;
+    margin-bottom: 27px;
+  }
+
+  .hero-paragraph {
+    font-size: 18px;
   }
 }
