@@ -1,8 +1,4 @@
 /* Mobile */
-.hero .container {
-  padding: 64px 20px;
-}
-
 .hero-content {
   display: flex;
   flex-direction: column;
@@ -66,7 +62,6 @@
 
   .hero-title {
     max-width: 312px;
-    margin-bottom: 0;
   }
 
   .hero-column {
