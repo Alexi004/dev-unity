@@ -1,33 +1,23 @@
-.section-title {
-  font-weight: 700;
-  text-align: center;
-  width: 100%;
+.our-works-title {
   margin-bottom: 24px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-@media only screen and (min-width: 768px) {
-  .section-title {
-    max-width: 704px;
-  }
 }
 
 @media only screen and (min-width: 1440px) {
-  .section-title {
+  .our-works-title {
     max-width: 768px;
   }
 }
 
+.our-works-title,
 .our-works-description {
-  font-weight: 400;
-  text-align: center;
-
-  width: 100%;
-  margin-bottom: 40px;
-
+  max-width: 768px;
   margin-left: auto;
   margin-right: auto;
+  text-align: center;
+}
+
+.our-works-description {
+  margin-bottom: 40px;
 }
 
 @media only screen and (min-width: 1440px) {
@@ -40,7 +30,6 @@
 .our-works-list {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   gap: 12px;
 }
 
@@ -48,6 +37,13 @@
   .our-works-list {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .our-works-list {
+    max-width: 1280px;
+    margin: 0 auto;
   }
 }
 
@@ -63,6 +59,4 @@
 
 .our-works-image {
   width: 100%;
-  height: auto;
 }
-
