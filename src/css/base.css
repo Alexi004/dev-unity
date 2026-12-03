@@ -9,32 +9,117 @@ body {
 .section {
   padding: 64px 0;
 }
-@media only screen and (min-width: 1312px) {
+@media only screen and (min-width: 1440px) {
   .section {
     padding: 112px 0;
   }
 }
+
 .section-title {
-  font-size: 48px;
+  font-size: 36px;
   line-height: 1.2;
   color: #000;
 }
-
-.container {
-  max-width: 375px;
-
-  padding: 0 20px;
-  margin: 0 auto;
-}
-@media only screen and (min-width: 768px) {
-  .container {
-    max-width: 768px;
-    padding: 0 32px;
+@media only screen and (min-width: 1440px) {
+  .section-title {
+    font-size: 48px;
   }
 }
-@media only screen and (min-width: 1312px) {
-  .container {
-    max-width: 1312px;
-    padding: 0 64px;
+
+.section-footer {
+  padding: 48px 0;
+}
+@media only screen and (min-width: 1440px) {
+  .section-footer {
+    padding: 80px 0;
   }
+}
+
+/* Logo */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  font-weight: 500;
+  font-size: 31px;
+  line-height: 1.4;
+}
+
+.logo-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  fill: currentColor;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 23px;
+  border: 1px solid #000;
+  font: inherit;
+  transition:
+    background-color 300ms ease-out,
+    color 300ms ease-out;
+}
+
+/* Sizes */
+.btn-small {
+  padding: 8px 20px;
+}
+.btn-icon {
+  padding: 8px;
+}
+
+/* Primary: Start Your Creation */
+.btn-primary {
+  background-color: #000;
+  color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: transparent;
+  color: #000;
+}
+.btn-primary:active {
+  background-color: #aaa;
+  color: #000;
+}
+
+/* Secondary: бургер-кнопка */
+.btn-secondary {
+  background-color: transparent;
+  color: #000;
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: #000;
+  color: #fff;
+}
+.btn-secondary:active {
+  background-color: #444;
+  color: #fff;
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Links */
+.link {
+  padding: 0 4px;
+  transition: background-color 300ms ease-out;
+}
+.link:hover,
+.link:focus-visible {
+  outline: 1px solid #000;
+  outline-offset: -1px;
+}
+.link:active {
+  background-color: #eee;
 }
