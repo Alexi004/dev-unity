@@ -1,30 +1,19 @@
-.materials {
-  padding-top: 64px;
-  padding-bottom: 64px;
-}
-
 .materials-title {
-  margin-bottom: 32px;
-  font-weight: 700;
-  font-size: 32px;
-  line-height: 1.2;
+  margin-bottom: 40px;
   text-align: center;
-  color: #111111;
 }
 
 .materials-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+  gap: 12px;
 }
 
 .materials-item {
   position: relative;
   overflow: hidden;
   width: 100%;
+  height: 314px;
   background-color: #1a1a1a;
 }
 
@@ -40,7 +29,11 @@
   pointer-events: none;
 }
 
-.materials-picture,
+.materials-picture {
+  display: block;
+  height: 100%;
+}
+
 .materials-img {
   display: block;
   width: 100%;
@@ -54,77 +47,57 @@
   left: 0;
   right: 0;
   z-index: 1;
-  padding: 20px 16px;
+  padding: 12px;
   color: #ffffff;
 }
 
 .materials-subtitle {
-  margin-bottom: 8px;
+  margin-bottom: 12px;
   font-weight: 700;
-  font-size: 16px;
-  line-height: 1.3;
-  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.4;
 }
 
 .materials-text {
   font-weight: 400;
-  font-size: 13px;
-  line-height: 1.45;
-  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.5;
 }
 
-@media screen and (min-width: 768px) {
-  .materials {
-    padding-top: 80px;
-    padding-bottom: 80px;
-  }
-
-  .materials-title {
-    margin-bottom: 40px;
-    font-size: 36px;
-  }
-
+@media only screen and (min-width: 768px) {
   .materials-list {
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 12px;
   }
 
   .materials-item {
-    width: calc((100% - 32px) / 3);
+    width: calc((100% - 24px) / 3);
+    height: 596px;
   }
 
   .materials-item:nth-child(n + 4) {
-    width: calc((100% - 16px) / 2);
-  }
-
-  .materials-content {
-    padding: 20px 14px;
+    width: calc((100% - 12px) / 2);
   }
 }
 
-@media screen and (min-width: 1280px) {
-  .materials {
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-
-  .materials-title {
-    margin-bottom: 48px;
-    font-size: 40px;
-  }
-
+@media only screen and (min-width: 1440px) {
   .materials-list {
     flex-wrap: nowrap;
-    gap: 16px;
+    gap: 12px;
   }
 
   .materials-item,
   .materials-item:nth-child(n + 4) {
-    width: calc((100% - 64px) / 5);
+    width: calc((100% - 48px) / 5);
+    height: 673px;
   }
 
-  .materials-content {
-    padding: 24px 16px;
+  .materials-subtitle {
+    font-size: 20px;
+  }
+
+  .materials-text {
+    font-size: 18px;
   }
 }
