@@ -2,12 +2,6 @@
   margin-bottom: 24px;
 }
 
-@media only screen and (min-width: 1440px) {
-  .our-works-title {
-    max-width: 768px;
-  }
-}
-
 .our-works-title,
 .our-works-description {
   max-width: 768px;
@@ -23,7 +17,6 @@
 @media only screen and (min-width: 1440px) {
   .our-works-description {
     font-size: 18px;
-    max-width: 768px;
   }
 }
 
