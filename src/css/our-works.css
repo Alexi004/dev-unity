@@ -1,0 +1,55 @@
+.our-works-title {
+  margin-bottom: 24px;
+}
+
+.our-works-title,
+.our-works-description {
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.our-works-description {
+  margin-bottom: 40px;
+}
+
+@media only screen and (min-width: 1440px) {
+  .our-works-description {
+    font-size: 18px;
+  }
+}
+
+.our-works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media only screen and (min-width: 768px) {
+  .our-works-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .our-works-list {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+}
+
+.our-works-item {
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) {
+  .our-works-item {
+    width: calc((100% - 12px) / 2);
+  }
+}
+
+.our-works-image {
+  width: 100%;
+}
