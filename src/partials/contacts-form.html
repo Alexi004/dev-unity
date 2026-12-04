@@ -1,3 +1,84 @@
-<section>
-  <div class="container"></div>
+<section class="section">
+  <div class="container contacts-container">
+    <div class="contacts-form-wrap">
+      <h2 class="contacts-title">Bring Your Vision to Life</h2>
+      <h3 class="contacts-subtitle">
+        You're in the right place. Share your thoughts with us, and we'll
+        collaborate to make your concept a reality.
+      </h3>
+
+      <form class="contacts-form">
+        <div class="contact-input-wrap">
+          <label for="user-name">Name*</label>
+          <input
+            class="contacts-input"
+            type="text"
+            name="user-name"
+            id="user-name"
+            placeholder="Your name"
+            minlength="5"
+            maxlength="64"
+            required
+          />
+        </div>
+
+        <div class="contact-input-wrap">
+          <label for="user-email">Email*</label>
+          <input
+            class="contacts-input"
+            type="email"
+            name="user-email"
+            id="user-email"
+            placeholder="Your email"
+            pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+            required
+          />
+        </div>
+
+        <div class="contact-input-wrap">
+          <label for="user-feedback" class="modal-label"
+            >Describe Your Vision</label
+          >
+          <textarea
+            class="contacts-input contacts-feedback"
+            name="user-feedback"
+            id="user-feedback"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+            maxlength="500"
+          ></textarea>
+        </div>
+
+        <button class="contacts-btn" type="submit">
+          Start the Conversation
+        </button>
+      </form>
+    </div>
+    <picture>
+      <source
+        media="(min-width: 768px)"
+        srcset="
+          ./img/contacts/contacts_tab.jpg    1x,
+          ./img/contacts/contacts_tab@2x.jpg 2x
+        "
+      />
+      <source
+        media="(min-width: 1440px)"
+        srcset="
+          ./img/contacts/contacts_desk.jpg    1x,
+          ./img/contacts/contacts_desk@2x.jpg 2x
+        "
+      />
+      <img
+        class="contacts-image"
+        src="./img/contacts/contacts_mob.jpg"
+        srcset="
+          ./img/contacts/contacts_mob.jpg    1x,
+          ./img/contacts/contacts_mob@2x.jpg 2x
+        "
+        alt="Open sketchbook displaying hand-drawn clothing designs, including a denim jacket and trousers, surrounded by fabric swatches, a measuring tape, and a pencil on a wooden worktable."
+        width="335"
+        height="566"
+      />
+    </picture>
+  </div>
 </section>
