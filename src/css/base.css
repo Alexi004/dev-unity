@@ -1,3 +1,8 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
 body {
   font-family: 'Roboto', sans-serif;
   background-color: #fff;
@@ -68,10 +73,10 @@ body {
 
 /* Sizes */
 .btn-small {
-  padding: 8px 20px;
+  padding: 7px 19px;
 }
 .btn-icon {
-  padding: 8px;
+  padding: 7px;
 }
 
 /* Primary: Start Your Creation */
@@ -95,7 +100,7 @@ body {
   color: #000;
 }
 .btn-secondary:hover,
-.btn-secondary:focus {
+.btn-secondary:focus-visible {
   background-color: #000;
   color: #fff;
 }
