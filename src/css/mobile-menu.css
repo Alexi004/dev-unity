@@ -49,8 +49,12 @@
 }
 
 .mobile-menu-item {
-  padding: 12px 0;
   text-align: center;
+}
+
+.mobile-menu-list .link {
+  display: block;
+  padding: 12px 0;
 }
 
 .mobile-menu-cta {

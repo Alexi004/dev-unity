@@ -1,13 +1,15 @@
-/* Header */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   padding: 5px 0;
+  background-color: #fff;
 }
 
 .header-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 62px;
 }
 
 /* Header right */
@@ -28,6 +30,10 @@
   gap: 24px;
 }
 
+.main-nav-list li {
+  padding: 19px 0;
+}
+
 .main-nav-link {
   display: block;
   white-space: nowrap;
@@ -38,6 +44,7 @@
   display: flex;
   align-items: center;
   gap: 16px;
+  padding: 11px 0;
 }
 
 /* Header button */
