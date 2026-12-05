@@ -1,27 +1,18 @@
 .contacts-container {
-  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   gap: 40px;
 }
 
 .contacts-form-wrap {
-  width: 100%;
-}
-
-.contacts-form {
-  width: 100%;
+  padding-top: 40px;
 }
 
 .contacts-title {
-  font-size: 36px;
-  line-height: 1.2;
   margin-bottom: 24px;
 }
 
 .contacts-subtitle {
-  font-size: 16px;
-  line-height: 1.5;
   font-weight: 400;
   margin-bottom: 32px;
 }
@@ -32,7 +23,7 @@
   gap: 24px;
 }
 
-.contact-input-wrap {
+.contacts-field {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -40,24 +31,21 @@
 
 .contacts-input {
   border: 1px solid #000;
-  transition: border 300ms ease-out;
   outline: none;
   padding: 12px;
   line-height: 1.5;
   transition:
     color 300ms ease-out,
-    border 300ms ease-out;
+    border-color 300ms ease-out;
 }
-.contacts-input:invalid {
+.contacts-input:user-invalid {
   color: #c40000;
-  border: 1px solid #c40000;
+  border-color: #c40000;
 }
 .contacts-input:focus {
-  border: 1px solid #aaa;
+  border-color: #aaa;
 }
 .contacts-input::placeholder {
-  font-size: 16px;
-  line-height: 1.5;
   color: rgba(0, 0, 0, 0.6);
 }
 
@@ -67,57 +55,33 @@
 }
 
 .contacts-btn {
-  cursor: pointer;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #fff;
   width: 100%;
-  padding: 12px 24px;
-  background-color: #000;
-  border: 1px solid #000;
-  transition:
-    background-color 300ms ease-out,
-    color 300ms ease-out;
-}
-.contacts-btn:active {
-  background-color: #aaa;
-  color: #fff;
 }
 
-@media screen and (min-width: 768px) {
+.contacts-image {
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) {
   .contacts-btn {
-    padding: 12px 24px;
     align-self: flex-start;
-    width: unset;
-  }
-
-  .contacts-image {
-    width: 704px;
-    height: 566px;
+    width: auto;
   }
 }
 
-@media screen and (min-width: 1440px) {
+@media only screen and (min-width: 1440px) {
   .contacts-container {
     align-items: center;
     flex-direction: row;
     gap: 80px;
   }
 
-  .contacts-title {
-    font-size: 48px;
-  }
-
   .contacts-subtitle {
     font-size: 18px;
   }
 
-  .contacts-image {
-    width: 616px;
-    height: 734px;
-  }
-
-  .contacts-container picture {
-    flex-shrink: 0;
+  .contacts-form-wrap,
+  .contacts-picture {
+    width: calc((100% - 80px) / 2);
   }
 }
