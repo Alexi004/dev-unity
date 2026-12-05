@@ -1,0 +1,66 @@
+.our-principles-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.our-principles-left {
+  padding-top: 40px;
+}
+
+.our-principles-title {
+  margin-bottom: 24px;
+}
+
+.our-principles-text {
+  margin-bottom: 32px;
+}
+
+.our-principles-list {
+  padding: 8px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.our-principles-subtitle {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.our-principles-image {
+  width: 100%;
+}
+
+@media only screen and (min-width: 768px) {
+  .our-principles-list {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .our-principles-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .our-principles-wrapper {
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .our-principles-left,
+  .our-principles-right {
+    width: calc((100% - 80px) / 2);
+  }
+
+  .our-principles-text {
+    font-size: 18px;
+  }
+
+  .our-principles-subtitle {
+    font-size: 20px;
+  }
+}
