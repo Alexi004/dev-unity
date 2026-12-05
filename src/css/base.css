@@ -113,12 +113,15 @@ body {
 /* Links */
 .link {
   padding: 0 4px;
-  transition: background-color 300ms ease-out;
+  outline: 1px solid transparent;
+  outline-offset: -1px;
+  transition:
+    outline-color 300ms ease-out,
+    background-color 300ms ease-out;
 }
 .link:hover,
 .link:focus-visible {
-  outline: 1px solid #000;
-  outline-offset: -1px;
+  outline-color: #000;
 }
 .link:active {
   background-color: #eee;
