@@ -22,15 +22,6 @@
   flex-direction: column;
   width: calc((100% - 48px) / 2);
   gap: 24px;
-  box-shadow: 4px 6px 12px rgba(0, 0, 0, 0.12);
-  transition:
-    transform 250ms ease,
-    box-shadow 250ms ease;
-}
-
-.manifesto-item:hover {
-  transform: translate(-3px, -4px);
-  box-shadow: 7px 12px 20px rgba(0, 0, 0, 0.2);
 }
 
 .manifesto-icon {
