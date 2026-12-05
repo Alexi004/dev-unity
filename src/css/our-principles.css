@@ -56,19 +56,11 @@
     width: calc((100% - 80px) / 2);
   }
 
-  .our-principles-item {
-    max-width: calc((100% - 24px) / 2);
-  }
-
   .our-principles-text {
     font-size: 18px;
   }
 
   .our-principles-subtitle {
     font-size: 20px;
-  }
-
-  .our-principles-right {
-    max-width: 616px;
   }
 }
